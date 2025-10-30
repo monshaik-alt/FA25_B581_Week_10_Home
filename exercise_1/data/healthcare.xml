@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<HealthcareRecord xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="healthcare.xsd">
+    <PatientID>1234</PatientID>
+    <PatientName>Katrina</PatientName>
+    <Age>30</Age>
+    <Gender>Female</Gender>
+    <Diagnosis>Fever</Diagnosis>
+    <AdmissionDate>2025-10-25</AdmissionDate>
+    <DischargeDate>2025-10-28</DischargeDate>
+    <DoctorAssigned>Dr.Aishwarya</DoctorAssigned>
+</HealthcareRecord>

@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<product xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="product.xsd"
+         id="101"
+         category="electronics"
+         currency="IND">
+    <name>Wireless Headphones</name>
+    <price>10.30</price>
+    <quantity>50</quantity>
+    <available>true</available>
+    <releaseDate>2024-01-01</releaseDate>
+    <releaseTime>10:30:00</releaseTime>
+</product>

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<note xmlns="https://www.w3schools.com"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="https://www.w3schools.com example.xsd">
+    <to>Parents</to>
+    <from>Nisha</from>
+    <heading>Message</heading>
+    <body>Hi Daddy and momma i miss you sooo much.Take care</body>
+    <date>2025-10-30</date>
+    <priority>high</priority>
+    <attachments>
+        <file>letter.pdf</file>
+    </attachments>
+</note>

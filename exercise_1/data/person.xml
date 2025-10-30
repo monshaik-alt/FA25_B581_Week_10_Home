@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<person xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="person.xsd">
+    <name>Kareena</name>
+    <age>30</age>
+    <birthdate>1994-01-01</birthdate>
+    <gender>Female</gender>
+    <email>kareena01@email.com</email>
+    <phone>1234567899</phone>
+    <address>
+        <street>01 star Street</street>
+        <city>Indianapolis</city>
+        <state>Indiana</state>
+        <postalCode>46000</postalCode>
+        <country>USA</country>
+    </address>
+    <occupation>Healthcare Analyst</occupation>
+</person>
